@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ringsplat"
+version = "0.1.0"
+description = "Equirectangular 360 panorama → 3D Gaussian Splat (Apple Silicon / MPS friendly)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "DECK6" }]
+keywords = ["gaussian-splatting", "panorama", "360", "apple-silicon", "mps", "sharp", "3dgs"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "numpy>=1.24",
+    "Pillow>=10",
+    "py360convert>=1.0",
+    "plyfile>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/DECK6/ringsplat"
+Issues = "https://github.com/DECK6/ringsplat/issues"
+
+[project.scripts]
+ringsplat = "ringsplat:main"
+
+[tool.setuptools]
+py-modules = ["ringsplat"]

@@ -1,0 +1,27 @@
+# venv
+.venv/
+venv/
+*.egg-info/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# work artifacts
+work_sharp360/
+work/
+outputs/
+*.ply
+
+# model weights (must be downloaded separately)
+*.pt
+*.pth
+*.safetensors
+
+# OS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
